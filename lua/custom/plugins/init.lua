@@ -13,6 +13,9 @@ return {
         vim.g.copilot_node_command = nodePath
       end
 
+      -- print(vim.g.copilot_node_command)
+      -- check error:  tail -f ~/.local/state/nvim/logs/lsp.log
+
       -- [option to change LLM models] https://github.com/github/copilot.vim/issues/77
       -- `:Copilot model` to see the current model
       -- vim.g.copilot_settings = { selectedCompletionModel = 'xxxx' }

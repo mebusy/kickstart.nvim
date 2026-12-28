@@ -1160,6 +1160,7 @@ require('lazy').setup({
         'rust-analyzer',
         'omnisharp',
         'gopls',
+        'copilot-language-server',
       })
 
       vim.list_extend(ensure_installed, {
